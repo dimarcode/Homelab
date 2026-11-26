@@ -4,11 +4,10 @@
 **Host:** `pve-nuc-g6fn` (192.168.50.156/24)
 **Trigger:** Moved the Proxmox boot drive into a different NUC
 
-Similar to [[Fix boot after adding nvme]]
 ## Symptom
 
-- Proxmox boots normally and the local console works
-- The web UI (`https://<ip>:8006`) and can't be reached
+- Proxmox boots normally and the local console works.
+- The web UI (`https://<ip>:8006`) and SSH can't be reached from the LAN.
 - `ip a` shows `vmbr0` UP with the expected static IP, so the host *looks* configured.
 
 ## Cause
