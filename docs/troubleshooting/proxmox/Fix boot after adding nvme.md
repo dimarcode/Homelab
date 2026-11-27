@@ -74,7 +74,7 @@ iface vmbr0 inet static
         bridge-fd 0
 ```
 
-(Change enp4so to enp5so)
+(Change **enp4so** -> **enp5so**)
 
 ## Important!! Unmount /mnt/proxmox_root
 
